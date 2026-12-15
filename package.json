@@ -24,7 +24,7 @@
         "@flowfuse/mqtt-schema-agent": "^1.1.1",
         "@flowfuse/nr-launcher": "^3.3.2",
         "form-data": "^4.0.0",
-        "got": "^11.8.5",
+        "got": "^16.3.2",
         "semver": "~7.8.6",
         "ws": "^8.18.2"
     },
