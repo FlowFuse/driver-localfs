@@ -1,3 +1,6 @@
+#### 3.4.1: Release
+
+
 #### 3.4.0: Release
 
  - Bump the dev-dependencies group across 1 directory with 2 updates (#370)
