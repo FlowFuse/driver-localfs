@@ -28,7 +28,7 @@ For developing the time-series feature only, every team's database can use one Q
 docker run -d --name questdb -p 9000:9000 -e QDB_HTTP_USER=admin -e QDB_HTTP_PASSWORD=quest questdb/questdb:10.2.0
 ```
 
-Set `timeseries.enabled` in `flowforge.yml` and point the driver at the server:
+Set `timeseries.enabled` and point the driver at the server in your `flowforge.local.yml` (or `flowforge.yml`):
 
 ```yaml
 timeseries:
