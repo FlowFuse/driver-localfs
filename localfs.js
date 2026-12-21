@@ -18,6 +18,7 @@ const path = require('path')
 const semver = require('semver')
 const childProcess = require('child_process')
 const { WebSocket } = require('ws')
+const timeseries = require('./lib/timeseries')
 
 let initialPortNumber
 let initialAgentPortNumber
@@ -404,6 +405,11 @@ module.exports = {
     init: async (app, options) => {
         this._app = app
         this._options = options
+        const timeseriesOptions = app.config.driver.options?.timeseries
+        if (timeseriesOptions) {
+            // The forge enables time-series only when the driver has these methods
+            Object.assign(module.exports, timeseries.createApi(timeseriesOptions, app))
+        }
         this._projects = app.caches.getCache('driver-localfs-projects') // {}
         // need to clear redis as this should not be keeping state across restarts
         const _projectKeys = await this._projects.keys()
