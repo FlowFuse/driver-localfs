@@ -4,7 +4,7 @@ This will start/stop/monitor Node-RED instances and build separate useDirs for e
 
 ## Configure
 
-In the `flowforge.yml` file the following options can be set under the `drive.options` section
+In `flowforge.yml` (or `flowforge.local.yml`) the following options can be set under the `driver.options` section
 
 ```yaml
 ...
